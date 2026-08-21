@@ -5,9 +5,9 @@ import random
 # --- 1. Dynamic Import Helper for Games (Now imports the real modules!) ---
 try:
     # Importing from our new 'games' package structure we just built
-    from games.base_game import TicTacToeGame, Connect4Game, CheckersGame \ 
-                                 , OthelloGame, GomokuGame, BattleshipGame
-    
+   from games.base_game import (
+    TicTacToeGame, Connect4Game, CheckersGame, 
+    OthelloGame, GomokuGame, BattleshipGame)
 except ImportError:
     print("Loading default placeholder board games...") 
     
