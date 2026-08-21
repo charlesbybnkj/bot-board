@@ -1,4 +1,5 @@
 streamlit>=1.28.0
-random # Standard library module for random numbers, no need to install via pip unless logic changes drastically later
-datetime # Also standard library (date/timedelta), so maybe optional but harmless. 
-# Optional game engines - add these ONLY IF you use specific libraries like 'chess' or custom pygame images later!
+# random and datetime are standard Python libraries, no pip install needed unless we use a specific heavy library later like 'chess'.
+# Optional game engines - add these ONLY IF you use specific libraries like 'chess' or custom pygame images!
+# chess>=1.3.0 
+# pygame>=2.5.0 
