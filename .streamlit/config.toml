@@ -1,0 +1,11 @@
+[server]
+port = 8501
+address = "0.0.0.0"
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false # Clean up logs slightly for public apps
+
+# Optional: Set a default theme if you want it to look like an arcade immediately
+theme.base="dark" 
+theme.primaryColor="#FF4728" # Arcade Orange/Red accent
